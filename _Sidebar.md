@@ -4,7 +4,7 @@
 - [Getting Started](https://github.com/ArtFXDev/silex-socket-service/wiki/Getting-Started)
 
 🚀 Development:
-- AppStructure
+- [AppStructure](https://github.com/ArtFXDev/silex-socket-service/wiki/AppStructure)
 - Namespace
 - Rooms
 - Event
