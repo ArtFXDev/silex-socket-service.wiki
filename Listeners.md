@@ -9,7 +9,7 @@ So, if you want to add a new listeners, you just have to create a new.js files u
  ┗ 📜ui.js
 ```
 
-## Example
+## Code Example
 ```javascript
 module.exports = function (io) {                                  // <== the code start here
   myNamespace(io).on("connection", function (socket) {            // <== dccNamespace(io)... will be executed by index.js
