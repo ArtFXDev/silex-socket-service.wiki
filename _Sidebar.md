@@ -8,6 +8,6 @@
 - [Listeners](https://github.com/ArtFXDev/silex-socket-service/wiki/Listeners)
 - [Namespaces](https://github.com/ArtFXDev/silex-socket-service/wiki/Namespaces)
 - [Rooms](https://github.com/ArtFXDev/silex-socket-service/wiki/Rooms)
-- Event
+- [Events](https://github.com/ArtFXDev/silex-socket-service/wiki/Events)
 - Test
 
