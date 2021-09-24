@@ -10,5 +10,5 @@
 - [Namespaces](https://github.com/ArtFXDev/silex-socket-service/wiki/Namespaces)
 - [Rooms](https://github.com/ArtFXDev/silex-socket-service/wiki/Rooms)
 - [Events](https://github.com/ArtFXDev/silex-socket-service/wiki/Events)
-- Test
+- [Tests](https://github.com/ArtFXDev/silex-socket-service/wiki/Tests)
 
