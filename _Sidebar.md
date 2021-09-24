@@ -1,7 +1,7 @@
 - [Home](https://github.com/ArtFXDev/silex-socket-service/wiki)
 
 📚 Introduction:
-- Getting Started
+- [Getting Started](https://github.com/ArtFXDev/silex-socket-service/wiki/Getting-Started)
 
 🚀 Development:
 - AppStructure
