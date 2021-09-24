@@ -1,5 +1,3 @@
-# Getting Started
-
 Socket-io bridge between front app and dccs 
 
 ## Get Started
