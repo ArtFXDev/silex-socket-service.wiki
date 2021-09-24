@@ -1,0 +1,23 @@
+The app structure is pretty simple.
+
+Entry point is /index.js, he will scann and execute all .js files under /src/listeners
+
+📦src
+ ┣ 📂events
+ ┃ ┣ 📂dcc
+ ┃ ┃ ┗ 📜yourDccEvent.js
+ ┃ ┗ 📂ui
+ ┃ ┃ ┗ 📜yourEventUi.js
+ ┣ 📂listeners
+ ┃ ┣ 📜yourListener.js
+ ┣ 📂namespaces
+ ┃ ┣ 📂dcc
+ ┃ ┃ ┣ 📜yourDccNamespace.js
+ ┃ ┗ 📂ui
+ ┃ ┃ ┣ 📜yourUiNamespace.js
+ ┣ 📂rooms
+ ┃ ┣ 📜dcc.js
+ ┃ ┗ 📜ui.js
+ ┣ 📂store
+ ┃ ┗ 📜index.js
+ ┗ 📜index.js
