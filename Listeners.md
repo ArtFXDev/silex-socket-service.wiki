@@ -1,7 +1,7 @@
 They are automatically execute from index.js.
 So, if you want to add a new listeners, you just have to create a new.js files under listener directory
 
-## Example structure 
+## Files structure 
 ```
 📦listeners
  ┣ 📜dcc.js
