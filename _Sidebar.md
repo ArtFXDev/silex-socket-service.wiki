@@ -5,9 +5,9 @@
 
 🚀 Development:
 - [AppStructure](https://github.com/ArtFXDev/silex-socket-service/wiki/AppStructure)
+- [Listeners](https://github.com/ArtFXDev/silex-socket-service/wiki/Listeners)
 - Namespace
 - Rooms
 - Event
-- Listeners
 - Test
 
