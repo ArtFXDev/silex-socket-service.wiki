@@ -1,6 +1,7 @@
+📚 Doc
 - [Home](https://github.com/ArtFXDev/silex-socket-service/wiki)
 
-📚 Introduction:
+🔧 Introduction:
 - [Getting Started](https://github.com/ArtFXDev/silex-socket-service/wiki/Getting-Started)
 
 🚀 Development:
