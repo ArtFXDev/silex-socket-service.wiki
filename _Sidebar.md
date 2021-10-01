@@ -6,6 +6,7 @@
 
 🚀 Development:
 - [AppStructure](https://github.com/ArtFXDev/silex-socket-service/wiki/AppStructure)
+- [RoutingStructure](https://github.com/ArtFXDev/silex-socket-service/wiki/Routes)
 - [Listeners](https://github.com/ArtFXDev/silex-socket-service/wiki/Listeners)
 - [Namespaces](https://github.com/ArtFXDev/silex-socket-service/wiki/Namespaces)
 - [Rooms](https://github.com/ArtFXDev/silex-socket-service/wiki/Rooms)
