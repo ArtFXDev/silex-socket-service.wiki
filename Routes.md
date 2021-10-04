@@ -9,9 +9,9 @@
  ┃ ┣ 🔧disconnect: params: empty  # remove dccUuid from store
  ┃ ┗ 🔧initialization: params: (data, callback)  # data is the current context
  ┣ /dcc/action
- ┃ ┣ 🔧query: params: (data, callback) => emit data on /ui/query
- ┃ ┣ 🔧request: params: (data, callback) => emit data on /ui/request
- ┃ ┗ 🔧update: params: (data, callback) => emit data on /ui/update
+ ┃ ┣ 🔧query: params: (data, callback) => emit data on event query on /ui
+ ┃ ┣ 🔧request: params: (data, callback) => emit data on event request on /ui
+ ┃ ┗ 🔧update: params: (data, callback) => emit data on event update on /ui
  ┗ /ui
    ┣ 🔧disconnect: params: empty  # remove uiUuid from store
    ┣ 🔧getclients: params: (callback) # return store.dccs
