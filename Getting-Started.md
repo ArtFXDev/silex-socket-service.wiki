@@ -3,8 +3,8 @@ Socket-io bridge between front app and dccs
 ## Get Started
 On standalone : 
  - get latest release
- - ``` npm i ```
- - ``` npm run start ```
+ - ``` yarn ```
+ - ``` yarn start ```
 
 In desktop project:
   - Create .npmrc next to package.json and put that in:
